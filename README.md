@@ -55,12 +55,12 @@ docker build --build-arg VERSION=$VERSION -t ldap-auth-api:$VERSION .
 
 ### Run (carregando variáveis do host)
 ```powershell
-# Exemplo: passando envs necessários diretamente
-$env:LDAP_SERVER_URI = "ldap://jacarta.intranet.mpgo:389"
+# Exemplo: passando envs necessários diretamente (valores fictícios)
+$env:LDAP_SERVER_URI = "ldap://ldap.example.com:389"
 $env:LDAP_USE_SSL = "false"
-$env:LDAP_USER_BASE_DN = "dc=intranet,dc=mpgo"
+$env:LDAP_USER_BASE_DN = "dc=example,dc=com"
 $env:LDAP_SEARCH_ATTRIBUTE = "sAMAccountName"
-$env:LDAP_DOMAIN = "mpgo.mp.br"
+$env:LDAP_DOMAIN = "example.com"
 
 docker run --rm -p 8000:8000 `
   -e LDAP_SERVER_URI -e LDAP_USE_SSL -e LDAP_USER_BASE_DN -e LDAP_SEARCH_ATTRIBUTE -e LDAP_DOMAIN `

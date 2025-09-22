@@ -1,0 +1,9 @@
+# Normalize line endings
+* text=auto
+
+# Treat common text files as LF
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+Dockerfile text eol=lf

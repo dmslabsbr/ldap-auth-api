@@ -1,0 +1,41 @@
+# VCS
+.git
+.gitignore
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtualenvs
+.venv/
+ENV/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests and local logs
+.tests-cache/
+.pytest_cache/
+uvicorn.out.log
+uvicorn.err.log
+logs/
+*.log
+
+# Build/coverage artifacts
+/build/
+/dist/
+htmlcov/
+.coverage
